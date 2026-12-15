@@ -1,26 +1,26 @@
 class Sparklegit < Formula
   desc "Fast Git & GitHub TUI client with integrated AI Assistant"
   homepage "https://github.com/lawnect/sparklegit"
-  version "0.0.4"
+  version "0.0.5"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/lawnect/sparklegit/releases/download/v#{version}/sparklegit_v#{version}_darwin_arm64.tar.gz"
-      sha256 "213956807de087bdb6da87bbfe280376ea89b9b0a1372541dfeea46811761c8f"
+      sha256 "f4e5cbffcedfae295d4d340791b0ab11f2cce775400a44e54d44829dc77c6180"
     else
       url "https://github.com/lawnect/sparklegit/releases/download/v#{version}/sparklegit_v#{version}_darwin_amd64.tar.gz"
-      sha256 "8005f750ecf3ded72ecf42c8526a29d2065ea6df76c7ecabefbc3d4b2fe60bf6"
+      sha256 "191c1ff17d0038012d9c5fcc885e8f539e9e6b5599a953eeda6719f37b903819"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
       url "https://github.com/lawnect/sparklegit/releases/download/v#{version}/sparklegit_v#{version}_linux_arm64.tar.gz"
-      sha256 "1403d2fa6086d8ab71b53fec67b831106c9dc9d023af45185191e8591b235fee"
+      sha256 "ace21d752699f36ad6aac1eaa0b532559c4e01c48545ce6144814f07519b8583"
     else
       url "https://github.com/lawnect/sparklegit/releases/download/v#{version}/sparklegit_v#{version}_linux_amd64.tar.gz"
-      sha256 "5d04775e17cc2afb4d97223b02d0c55c27fb13aa0f9c99c614cbb8cebcb74927"
+      sha256 "0330a550d015da9040391ccde58f6323f4ab3d54ed7fb6a51a996050cc76f3e9"
     end
   end
 
