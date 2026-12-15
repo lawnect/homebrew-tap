@@ -1,6 +1,6 @@
 cask "sparklegit" do
-  version "0.0.10"
-  sha256 "c9a0e272feba2160a4b3d87a7fba927a913e9d6c9ab053fe251069af6196adfa"
+  version "0.0.11"
+  sha256 "a287f020754e70743e3c8c4e6a135f58d2813e323fd1327b746d95eb5366f365"
 
   url "https://github.com/lawnect/sparklegit/releases/download/v#{version}/SparkleGit_v#{version}_darwin_universal.dmg"
   name "SparkleGit"
